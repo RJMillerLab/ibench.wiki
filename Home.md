@@ -1,10 +1,14 @@
 # iBench 
 
-We have two development versions in this repository: iBench/trunk and iBench/branches/2525-Mehrnaz.
+We have several branches and tags in this this repository:
 
-* iBench/trunk - source code we produced to evaluate our Linearization Algorithms (Arocena et al., Value Invention in Data Exchange, SIGMOD 2013).
+* branch **master** main development branch for workable solutions. For experimental stuff create a new branch or work on the appropriate existing branch 
 
-* iBench/branches/2525-Mehrnaz - source code we are enhancing to evaluate MapMerge 
+* tag **SIGMOD-Linearization-Experiments-Version** - source code we produced to evaluate our Linearization Algorithms (Arocena et al., Value Invention in Data Exchange, SIGMOD 2013).
+
+* branch **2525-Mehrnaz** - source code we are enhancing to evaluate MapMerge 
+
+* branch **FDdataGen** - for developing the datagenerator that obeys FDs
 
 ## iBench 2525 Mehrnaz
 
