@@ -1,6 +1,6 @@
 # iBench Wiki
 
-* [https://bitbucket.org/ibencher/ibench/wiki/ConfigurationFile](wiki)
+* [Configuration File Format](ConfigurationFile)
 
 
 
