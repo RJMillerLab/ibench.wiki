@@ -1,6 +1,6 @@
 # iBench Wiki
 
-* [Wiki](wiki)
+* [ConfigurationFile](wiki)
 
 
 
