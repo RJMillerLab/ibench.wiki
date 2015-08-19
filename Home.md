@@ -1,8 +1,8 @@
 # iBench Wiki
 
-* [Configuration File Format](ConfigurationFile)
-
-
+* [Description of the Configuration File Format](ConfigurationFile)
+* [User Defined Primitives (UDPs)](udp)
+* [Metadata Generator Output](output)
 
 ## Repository Structure
 
