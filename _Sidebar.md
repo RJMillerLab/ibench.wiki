@@ -6,7 +6,7 @@
 
 * [Tutorial][tutorial]
 * [Supported output formats][outputs]
-* [Config file format][ConfigurationFile]
+* [Config file format][config]
 * [User-defined primitives][udps]
 
 ## Background
@@ -22,3 +22,4 @@
 [outputs]: https://github.com/RJMillerLab/ibench/wiki/outputs
 [udps]: https://github.com/RJMillerLab/ibench/wiki/udps
 [branches]: https://github.com/RJMillerLab/ibench/wiki/branches
+[config]: https://github.com/RJMillerLab/ibench/wiki/ConfigurationFile
