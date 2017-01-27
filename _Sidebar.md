@@ -20,6 +20,6 @@
 [home]: https://github.com/RJMillerLab/ibench/wiki/Home
 [tutorial]: https://github.com/RJMillerLab/ibench/wiki/tutorial
 [outputs]: https://github.com/RJMillerLab/ibench/wiki/outputs
-[udps]: https://github.com/RJMillerLab/ibench/wiki/udps
+[udps]: https://github.com/RJMillerLab/ibench/wiki/udp
 [branches]: https://github.com/RJMillerLab/ibench/wiki/branches
 [config]: https://github.com/RJMillerLab/ibench/wiki/ConfigurationFile
