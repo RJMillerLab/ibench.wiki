@@ -1,6 +1,6 @@
 ## System Overview
 
-* [Home][Home]
+* [Home][home]
 
 ## Usage
 
@@ -16,3 +16,9 @@
 ## Developers
 
 * [branch structure][branches]
+
+[home]: https://github.com/RJMillerLab/ibench/wiki/Home
+[tutorial]: https://github.com/RJMillerLab/ibench/wiki/tutorial
+[outputs]: https://github.com/RJMillerLab/ibench/wiki/outputs
+[udps]: https://github.com/RJMillerLab/ibench/wiki/udps
+[branches]: https://github.com/RJMillerLab/ibench/wiki/branches
