@@ -19,6 +19,7 @@
 ## Background
 
 * [Research webpage](http://dblab.cs.toronto.edu/project/iBench/)
+* [Repository with Configurations and Scenarios][confRepos]
 
 ## Developers
 
@@ -34,3 +35,4 @@
 [branches]: https://github.com/RJMillerLab/ibench/wiki/branches
 [config]: https://github.com/RJMillerLab/ibench/wiki/ConfigurationFile
 [prim]: https://github.com/RJMillerLab/ibench/wiki/BuildinPrimitives
+[confRepos]: https://github.com/RJMillerLab/ibenchScenarioCollection
