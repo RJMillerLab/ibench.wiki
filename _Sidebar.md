@@ -2,12 +2,19 @@
 
 * [Home][home]
 
+## Installation and Tutorial
+
+* [Installation][install]
+* [Tutorial][tutorial]
+* [Commandline programs and options][cmd]
+
 ## Usage
 
-* [Tutorial][tutorial]
+* [Configuration][config]
 * [Supported output formats][outputs]
-* [Config file format][config]
+* [Built-in primitives][prim]
 * [User-defined primitives][udps]
+* [Controlling data generation][data]
 
 ## Background
 
@@ -18,8 +25,12 @@
 * [branch structure][branches]
 
 [home]: https://github.com/RJMillerLab/ibench/wiki/Home
+[data]: https://github.com/RJMillerLab/ibench/wiki/Data
+[install]: https://github.com/RJMillerLab/ibench/wiki/InstallAndUsage
+[cmd]: https://github.com/RJMillerLab/ibench/wiki/CMD
 [tutorial]: https://github.com/RJMillerLab/ibench/wiki/tutorial
 [outputs]: https://github.com/RJMillerLab/ibench/wiki/outputs
 [udps]: https://github.com/RJMillerLab/ibench/wiki/udp
 [branches]: https://github.com/RJMillerLab/ibench/wiki/branches
 [config]: https://github.com/RJMillerLab/ibench/wiki/ConfigurationFile
+[prim]: https://github.com/RJMillerLab/ibench/wiki/BuildinPrimitives
